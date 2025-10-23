@@ -1,6 +1,6 @@
 # 📝 Enunciat
 
-[Apuntes de la sesión](https://github.com/Marco-Poelsma/Web_-_S06)
+[Apuntes de la sesión](https://github.com/Marco-Poelsma/Web_S06)
 
 ## 🎯 Objectiu
 
